@@ -1,0 +1,315 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+:root {
+    --Neutral-900: hsl(227, 75%, 14%);
+    --Neutral-800: hsl(226, 25%, 17%);
+    --Neutral-700: hsl(225, 23%, 24%);
+    --Neutral-600: hsl(226, 11%, 37%);
+    --Neutral-300: hsl(0, 0%, 78%);
+    --Neutral-200: hsl(217, 61%, 90%);
+    --Neutral-100: hsl(0, 0%, 93%);
+    --Neutral-0: hsl(200, 60%, 99%);
+
+    --Red-400: hsl(3, 86%, 64%);
+    --Red-500: hsl(3, 71%, 56%);
+    --Red-700: hsl(3, 77%, 44%);
+
+    --Light-Gradient: linear-gradient(180deg, #EBF2FC 0%, #EEF8F9 100%);
+    --Dark-Gradient: linear-gradient(180deg, #040918 0%, #091540 100%);
+
+    --Font-family: 'Noto Sans', sans-serif;
+    --Font-size: 16px;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+
+}
+body {
+    font-family: var(--Font-family);
+    font-size: var(--Font-size);
+    background: var(--Light-Gradient);
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+}
+.change-theme-og {
+    background-color: var(--Neutral-0);
+    width: 90%;
+    
+    align-self: center;
+    
+    border-radius: 1rem;
+    
+    margin-top: 1rem;
+    padding: 0.5rem 0.5rem;
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    box-shadow: 0px 1px 10px var(--Neutral-200);
+}
+
+
+
+.change-theme-og button {
+    background: none;
+    border: none;
+}
+.change-theme-og .cambiatema {
+    background-color: var(--Neutral-100);
+    padding: 0.5rem;
+    border-radius: 0.6rem;
+    
+    cursor: pointer;
+}
+.cambiatema:hover {
+    background-color: var(--Neutral-300);
+}
+body.darkmode .cambiatema:hover {
+    background-color: var(--Neutral-600);
+}
+.change-theme-og button:focus {
+    border-radius: 0.6rem;
+    outline: 2px solid var(--Red-400);
+    outline-offset: 2px;
+}
+
+header {
+    width: 90%;
+    align-self: center;
+    
+    display: flex;
+    justify-content: space-between;
+    
+    margin-top: 1.5rem;
+}
+
+.botones-up {
+    padding: 0.6rem 1rem;
+    background-color: var(--Neutral-0);
+    border-radius: 1.2rem;
+    box-shadow: none;
+    border: 1px solid var(--Neutral-200);
+    font-size: 1rem;
+    
+    cursor: pointer;
+}
+.botones-up:focus {
+    outline: 2px solid var(--Red-400);
+    outline-offset: 2px;
+}
+.botones-up.selected {
+    background-color: var(--Red-700);
+    color: var(--Neutral-0);
+    border: none;
+    
+}
+nav {
+    display: flex;
+    gap: 0.8rem;
+}
+h1 {
+    color: var(--Neutral-900);
+}
+
+body.darkmode {
+    background: var(--Dark-Gradient);
+}
+.change-theme-og.darkmode {
+    background-color: var(--Neutral-800);
+    box-shadow: none;
+}
+.cambiatema.darkmode {
+    background-color: var(--Neutral-700);
+}
+body.darkmode .botones-up.selected {
+    background-color: var(--Red-400);
+    color: inherit;
+    border: none;
+}
+.botones-up.darkmode {
+    background-color: var(--Neutral-800);
+    border: 1px solid var(--Neutral-600);
+    
+    color: var(--Neutral-0);
+}
+h1.darkmode {
+    color: var(--Neutral-0);
+}
+.attribution { font-size: 11px; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
+
+/* Cajas Main */
+.cajas-grid {
+    width: 90%;
+    align-self: center;
+    margin-top: 1.5rem;
+    
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    
+    gap: 1rem;
+    
+}
+body.darkmode .cajas-grid section {
+    background-color: var(--Neutral-800);
+    border: var(--Neutral-600) 1px solid;
+    box-shadow: none;
+}
+.cajas-grid section {
+    background-color: var(--Neutral-0);
+
+    box-shadow: 0px 1px 10px var(--Neutral-200);
+    border-radius: 1rem;
+
+    padding: 1rem;
+}
+.cajas-grid section div {
+    display: flex;
+}
+
+.cajas-grid button {
+    border: var(--Neutral-900) 1px solid;
+    background: inherit;
+    padding: 0.5rem 1rem;
+    border-radius: 1rem;
+    cursor: pointer;
+    color: var(--Neutral-900);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+body.darkmode .cajas-grid button {
+    border: var(--Neutral-600) 1px solid;
+    color: var(--Neutral-0);
+}   
+.cajas-grid button:hover {
+    background-color: var(--Red-700);
+    border: var(--Red-700) 1px solid;
+    color: var(--Neutral-0);
+}
+body.darkmode .cajas-grid button:hover {
+    color: inherit;
+    background-color: var(--Red-400);
+    border: var(--Red-400) 1px solid;
+}
+.cajas-grid button:focus {
+    border-radius: 0.6rem;
+    outline: 2px solid var(--Red-400);
+    outline-offset: 2px;
+}
+.cajas-grid section img {
+    width: 60px;
+    height: 60px;
+}
+.cajas-grid div div {
+    display: flex;
+    flex-direction: column;
+
+    margin: 0 0 2rem 1rem;
+}
+body.darkmode .cajas-grid section div div h2 {
+    color: var(--Neutral-0);
+}
+body.darkmode .cajas-grid section div div p {
+    color: var(--Neutral-300);
+}
+.cajas-grid section .cajin {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/* FIN CajasMain */
+
+/* SWITCH */
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 40px;
+  height: 24px;
+}
+
+/* Hide default HTML checkbox */
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* The slider */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 2px;
+  bottom: 3px;
+  background-color: white;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+input:checked + .slider {
+  background-color: var(--Red-400);
+}
+
+input:focus + .slider {
+  box-shadow: 0 0 1px var(--Red-500);
+  outline: 2px solid var(--Red-400);
+    outline-offset: 2px;
+}
+
+input:checked + .slider:before {
+  -webkit-transform: translateX(18px);
+  -ms-transform: translateX(18px);
+  transform: translateX(18px);
+}
+
+/* Rounded sliders */
+.slider.round {
+  border-radius: 34px;
+}
+
+.slider.round:before {
+  border-radius: 50%;
+}
+input[type="checkbox"]:checked:hover + .slider {
+    background-color: var(--Red-700);
+}
+@media (max-width: 910px) {
+    .cajas-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 620px) {
+    .cajas-grid {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 540px){
+    header {
+        flex-direction: column;
+        align-items: center;
+
+    }
+}
